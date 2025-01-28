@@ -5,6 +5,7 @@
 [Curso ChatGPT 2024: Tutorial COMPLETO e GRATUITO para INICIANTES (Passo a Passo Com Exemplos)](https://www.youtube.com/watch?v=46CUyuZyhlk) <br>
 [Passos Para O Prompt Perfeito | ChatGPT](https://www.youtube.com/watch?v=oFGXr2pgKLY&t=139s) <br>
 [Engenharia de Prompt: O Guia Definitivo](https://www.youtube.com/watch?v=1VDcke66TRE) <br>
+[Série ChatGPT](https://www.youtube.com/watch?v=GA2m-1m4zxk&list=PLbmt8d_ueDMV76q66QhK0EmyM93Zh7l5Y) <br>
 
 **Outros**
 
