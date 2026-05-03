@@ -11,6 +11,6 @@ Associado a [Azure-IA](https://github.com/Wanderson304/Azure-IA/wiki/Forma%C3%A7
 
 **Outros**
 
-[????]() <br>
+[Lista de cada IA e para que serve](https://youtube.com/shorts/Nz4Jbvypci8?si=NcKjz7XlesUE-85q) - [[BASE]] <br>
 
 
