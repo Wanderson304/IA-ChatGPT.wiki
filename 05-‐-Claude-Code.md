@@ -20,6 +20,9 @@
 
 **Agents**
 
+[Como criar um agente de IA no Claude (sem código) | Passo a passo](https://www.youtube.com/watch?v=Isdzn_3Umbk) <br>
+[Como criar seu primeiro agente de IA com Claude Code (Guia Completo)](https://www.youtube.com/watch?v=McSEigcdSTA) <br>
+[Criei um agente de IA só com Claude Code (sem n8n)](https://www.youtube.com/watch?v=et9DOvjR0qw) <br>
 [NOVO Projetos do Claude Code: como usar com agentes de IA](https://www.youtube.com/watch?v=BzHGcCov-uk) <br>
 
 **Outros**
