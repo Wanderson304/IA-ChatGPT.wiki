@@ -8,6 +8,7 @@
 **Documentação**
 
 [Doc oficial](https://docs.ollama.com/) <br>
+[Instalar e configurar  Ollama no Windows/PowerShell](https://chatgpt.com/share/6b2d8eb2-5888-83b1-be5a-d8b3eb65b7e1) <br>
 
 **Outros**
 
