@@ -21,9 +21,6 @@
 **Agents**
 
 [NOVO Projetos do Claude Code: como usar com agentes de IA](https://www.youtube.com/watch?v=BzHGcCov-uk) <br>
-[]() <br>
-[]() <br>
-[]() <br>
 
 **Outros**
 
