@@ -5,7 +5,7 @@
 [CLAUDE CODE 2026: Curso Completo - 10 projetos do ZERO!](https://www.youtube.com/watch?v=uojVZlg6yD8) <br>
 [Claude Code: Curso Completo do Zero ao Avançado (5 Horas)](https://www.youtube.com/watch?v=MzMM5iV3GcU) <br>
 
-**Relatórios***
+**Relatórios**
 
 [Claude Code para Análise de Dados [GUIA DEFINITIVO]](https://www.youtube.com/watch?v=4nGpPMNuoMk) <br>
 [NOVO Claude Dashboards: como usar (passo a passo)](https://www.youtube.com/watch?v=b-L2qZ2dKX8) <br>
