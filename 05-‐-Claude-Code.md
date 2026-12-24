@@ -12,7 +12,7 @@
 [Como Analisar Dados com Claude (Passo a Passo Completo)](https://www.youtube.com/watch?v=tiTSq7gZFb0) <br>
 [Claude Code: Como Criar Relatórios Profissionais em Minutos! | Carlos Pires Consultor](https://www.youtube.com/watch?v=RcKSS-Uk0W0) <br>
 [Como Usar Claude Code no Power BI | Relatórios no Automático! (Passo a Passo Completo)](https://www.youtube.com/watch?v=QqFYvyCOuK0) <br>
-[Testei o Claude Sheets para Análise de Vendas e é ABSURDO!](https://www.youtube.com/watch?v=h5C9qV53yjQ&list=PLKkBTCJn3uwhN1mI_qcm8RY9qZPG0xL9q) <br>
+[ANÁLISE DE DADOS COM O CLAUDE](https://www.youtube.com/playlist?list=PLKkBTCJn3uwhN1mI_qcm8RY9qZPG0xL9q)  <br>
 
 **Tarefas**
 
